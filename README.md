@@ -66,7 +66,7 @@ Returns `201` with the saved records, or `400` if a sensor type or required fiel
 
 ## Tech Stack
 
-- **Hardware:** ESP32, ultrasonic sensor, DHT11 temperature/humidity sensor, PIR motion sensor, LED, servo motor, ESP32-CAM
+- **Hardware:** ESP32, ultrasonic sensor, DHT11 temperature/humidity sensor, LED, servo motor, ESP32-CAM
 - **Firmware:** MicroPython (Thonny IDE)
 - **Backend:** Python, Flask
 - **Database:** MongoDB Atlas (PyMongo)
@@ -76,33 +76,27 @@ Returns `201` with the saved records, or `400` if a sensor type or required fiel
 ## Getting Started
 
 ### Prerequisites
-
 - Python 3.9+
 - A MongoDB Atlas cluster (free tier is enough)
 - A Ubidots account and device
 - An ESP32 flashed with MicroPython, and Thonny IDE
 
 ### 1. Clone
-
 ```bash
 git clone https://github.com/Jenggot2008/SIC6_HSC046.git
 cd SIC6_HSC046
 ```
 
 ### 2. Run the API
-
 ```bash
 pip install flask pymongo
 export MONGO_URI="your-mongodb-connection-string"
 python app.py
 ```
-
 The API starts on port `5000`.
-
 > `app.py` currently reads the connection string from a variable inside the file. Move it to an environment variable (as above) before publishing, and never commit real credentials.
 
 ### 3. Set up the ESP32
-
 1. Open the firmware file in Thonny.
 2. Fill in `SSID`, `PASSWORD`, your Ubidots `TOKEN`, and set `FLASK_URL` to the IP address of the computer running the API.
 3. Wiring used in the code: ultrasonic TRIG = GPIO 22, ECHO = GPIO 23; DHT11 = GPIO 15; PIR = GPIO 18; LED = GPIO 5.
@@ -135,6 +129,3 @@ The API starts on port `5000`.
 - [e.g. move secrets to environment variables, add authentication to the API]
 - [e.g. more waste categories, mobile app for street cleaners]
 
----
-
-*"Kebersihan adalah sebagian dari iman."*
