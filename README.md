@@ -3,7 +3,7 @@ An AI and IoT smart bin that detects waste with a camera, sorts it into **organi
 
 Built by **Team RGF BAKSO** during a six-month competition.
  
-[WasteFlow Prototype](photo/prototype.png)
+![WasteFlow Prototype](photo/prototype.png)
  
 ## Problem and Goal
  
@@ -92,11 +92,15 @@ streamlit run chatbot/app.py
 ```
 
 ## Screenshots
-[WasteFlow Prototype](photo/prototype.png)
-[YOLO Detection](photo/yolo-detect.png)
-[Ubidots Dashboard](photo/ubidots.png)
-[Chatbot Interface](photo/chatbot.png)
-[Chatbot Answer Example](photo/answer-chatbot.png)
+### Prototype
+![WasteFlow Prototype](photo/prototype.png)
+### YOLO Detection
+![YOLO Detection](photo/yolo-detect.png)
+### Ubidots Dashboard
+![Ubidots Dashboard](photo/ubidots.png)
+### Chatbot
+![Chatbot Interface](photo/chatbot.png)
+![Chatbot Answer Example](photo/answer-chatbot.png)
  
 ## Team and Roles
  **Team RGF BAKSO** (4 members): Razan, Raivand, Riri (ME! ><), Nana.
