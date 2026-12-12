@@ -46,7 +46,7 @@ Question --> Streamlit --> Chroma retrieval (SQLite waste data) --> Gemini --> A
  
 ## Repository Structure 
 | Name File | Purpose |
-|--------------|----------------|---------|
+| --------------|---------|
 | `AI` | YOLO detection from the ESP32-CAM stream, sends the class to the ESP32 |
 | `code servo` | Opens and closes the three servos |
 | `code ultrasonic untuk ubidots` | Counts waste and posts to Ubidots |
