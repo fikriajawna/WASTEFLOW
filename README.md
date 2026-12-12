@@ -3,7 +3,7 @@ An AI and IoT smart bin that detects waste with a camera, sorts it into **organi
 
 Built by **Team RGF BAKSO** during a six-month competition.
  
-[WasteFlow prototype](prototype.png)
+[WasteFlow prototype](photo/prototype.png)
  
 ## Problem and Goal
  
@@ -48,10 +48,10 @@ Question --> Streamlit --> Chroma retrieval (SQLite waste data) --> Gemini --> A
 ## Repository Structure 
 | Name File | Purpose |
 | --------------|---------|
-| `AI` | YOLO detection from the ESP32-CAM stream, sends the class to the ESP32 |
-| `code servo` | Opens and closes the three servos |
-| `code ultrasonic untuk ubidots` | Counts waste and posts to Ubidots |
-| `code streamlit (UI)` | Streamlit chatbot with Gemini and RAG |
+| `[AI](code/AI)` | YOLO detection from the ESP32-CAM stream, sends the class to the ESP32 |
+| `[servo](code/servo)` | Opens and closes the three servos |
+| `[ultrasonic untuk ubidots](code/ultrasonic untuk ubidots)` | Counts waste and posts to Ubidots |
+| `[streamlit (UI)](code/streamlit (UI))` | Streamlit chatbot with Gemini and RAG |
   
 ## Tech Stack
  - **Hardware:** ESP32, ESP32-CAM, 3 servo motors, 3 ultrasonic sensors
@@ -92,11 +92,11 @@ streamlit run chatbot/app.py
 ```
 
 ## Screenshots
-[WasteFlow Prototype](prototype.png)
-[YOLO Detection](yolo-detect.png)
-[Ubidots Dashboard](ubidots.png)
-[Chatbot Interface](chatbot.png)
-[Chatbot Answer Example](answer-chatbot.png)
+[WasteFlow Prototype](photo/prototype.png)
+[YOLO Detection](photo/yolo-detect.png)
+[Ubidots Dashboard](photo/ubidots.png)
+[Chatbot Interface](photo/chatbot.png)
+[Chatbot Answer Example](photo/answer-chatbot.png)
  
 ## Team and Roles
  **Team RGF BAKSO** (4 members): Razan, Raivand, Riri (ME! ><), Nana.
