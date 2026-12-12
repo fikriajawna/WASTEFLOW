@@ -1,5 +1,6 @@
 # WasteFlow: The Future's Eco Show
 > An AI and IoT smart bin that detects waste with a camera, sorts it into **organic**, **inorganic**, and **hazardous (B3)** bins using servo motors, counts waste per category on a live dashboard, and includes a chatbot that teaches people how to sort waste.
+
 Built by **Team RGF BAKSO** during a six-month competition.
  
 <!-- Add a hero image or GIF of the prototype: ![WasteFlow prototype](docs/prototype.jpg) -->
