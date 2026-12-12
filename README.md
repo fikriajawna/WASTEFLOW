@@ -48,10 +48,10 @@ Question --> Streamlit --> Chroma retrieval (SQLite waste data) --> Gemini --> A
 ## Repository Structure 
 | Name File | Purpose |
 | --------------|---------|
-| `[AI](code/AI)` | YOLO detection from the ESP32-CAM stream, sends the class to the ESP32 |
-| `[servo](code/servo)` | Opens and closes the three servos |
-| `[ultrasonic untuk ubidots](code/ultrasonic untuk ubidots)` | Counts waste and posts to Ubidots |
-| `[streamlit (UI)](code/streamlit (UI))` | Streamlit chatbot with Gemini and RAG |
+| [AI](code/AI) | YOLO detection from the ESP32-CAM stream, sends the class to the ESP32 |
+| [servo](code/servo) | Opens and closes the three servos |
+| [ultrasonic untuk ubidots](code/ultrasonic untuk ubidots) | Counts waste and posts to Ubidots |
+| [streamlit (UI)](code/streamlit (UI)) | Streamlit chatbot with Gemini and RAG |
   
 ## Tech Stack
  - **Hardware:** ESP32, ESP32-CAM, 3 servo motors, 3 ultrasonic sensors
