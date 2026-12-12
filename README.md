@@ -3,7 +3,7 @@ An AI and IoT smart bin that detects waste with a camera, sorts it into **organi
 
 Built by **Team RGF BAKSO** during a six-month competition.
  
-[WasteFlow prototype](photo/prototype.png)
+[WasteFlow Prototype](photo/prototype.png)
  
 ## Problem and Goal
  
