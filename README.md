@@ -63,8 +63,8 @@ Question --> Streamlit --> Chroma retrieval (SQLite waste data) --> Gemini --> A
 ## Getting Started
 ### 1. Clone
 ```bash
-git clone https://github.com/fikriajawna/WASTEFLOW.git
-cd WASTEFLOW
+git clone https://github.com/fikriajawna/WasteFlow.git
+cd WasteFlow
 ```
 ### 2. Configure secrets
 Never put keys in the code. Create a `.env` file (and add it to `.gitignore`):
